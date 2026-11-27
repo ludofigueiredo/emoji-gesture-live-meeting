@@ -1,4 +1,6 @@
 opencv-python
 mediapipe
 pyvirtualcam
-pillow
+moderngl
+trimesh
+scipy
